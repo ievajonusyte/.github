@@ -1,6 +1,6 @@
 Hi, I'm Ieva 👋
 
-💻 Software Test Engineer  
+💻 Embedded Software Test Engineer, R&D
 📍 Based in Zürich, Switzerland     
 
 ## About me
